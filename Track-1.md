@@ -32,7 +32,7 @@ He’s the author of The Book of CSS3 and The Modern Web, and has written for Ne
 
 ---
 
-## 10:35 Dan Edwards
+## 11:45 Dan Edwards
 
 ### Finding Your Mojo
 
